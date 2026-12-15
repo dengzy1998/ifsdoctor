@@ -1,0 +1,11 @@
+[uid=1 +script prefix=/before]
+[?uid=9 ?gid=2] /first={
+echo first
+}
+[-script]
+second
+[?uid=8 ?gid=3 ?+script]
+[prefix=/later]
+third
+/explicit=host
+fifth

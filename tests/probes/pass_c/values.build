@@ -1,0 +1,10 @@
+[perms=4755 uid=root] /setuid-short={
+}
+[perms=04755] /setuid-long={
+}
+[perms=755] /ordinary={
+}
+[perms=0] /zero={
+}
+[sha256=abc] /hash={
+}

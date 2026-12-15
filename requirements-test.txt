@@ -1,0 +1,7 @@
+# Reproducible Linux / Python 3.11+ source-test environment.
+# Exact versions observed locally; artifact downloads/hashes are unverified.
+pytest==9.2.0
+pluggy==1.7.0
+packaging==24.0
+iniconfig==2.3.1
+Pygments==2.21.0

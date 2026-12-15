@@ -1,0 +1,14 @@
+[search=files]
+[virtual=x86_64,bios] .boot = {
+startup-bios
+PATH=/proc/boot procnto
+}
+[+script] .script = {
+devc-ser8250 -e -b115200 &
+reopen /dev/ser1
+[+session] PATH=:/proc/boot esh
+}
+libc.so
+devc-ser8250
+esh
+[type=link] /proc/boot/libc.so.1=/proc/boot/libc.so

@@ -1,0 +1,21 @@
+[search=files]
+[virtual=aarch64le,raw] .boot = {
+startup-qemu-aarch64
+PATH=/proc/boot LD_LIBRARY_PATH=/proc/boot procnto-smp
+}
+[+script] .script = {
+devc-ser8250 -e -b115200 &
+reopen /dev/ser1
+echo ifsdoctor startup script reached
+[+session] PATH=:/proc/boot esh
+}
+devc-ser8250
+esh
+libc.so
+libgcc_s.so.1
+[type=link] /proc/boot/ksh=/proc/boot/esh
+[data=copy uid=0 gid=0 perms=0644] /etc/system/config.txt = {
+name=ifsdoctor-qemu
+console=/dev/ser1
+}
+[+compress] /etc/system/banner=files/banner.txt

@@ -1,0 +1,12 @@
+/proc/boot/app-long={
+payload
+}
+[+script] /probe-script={
+/proc/boot/app-long
+PATH=/proc/boot X=1 app-long
+on -t /dev/console deliberately-absent
+exec deliberately-absent
+app
+procnto-helper
+/other/app-long
+}

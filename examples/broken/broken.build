@@ -1,0 +1,15 @@
+[search=files]
+[virtual=x86_64,bios] .boot = {
+startup-bios
+PATH=/proc/boot procnto
+}
+[+script] .script = {
+devb-eide &
+}
+/proc/boot/missing=not-present
+/proc/boot/duplicate=files/ok
+/proc/boot/duplicate=files/ok
+[frobnicate=3] /proc/boot/odd=files/ok
+[perms=0999] /proc/boot/bad-perms=files/ok
+[uid=0 perms=04755] /proc/boot/privileged=files/ok
+/proc/boot/staged=$QNX_STAGE/not-present

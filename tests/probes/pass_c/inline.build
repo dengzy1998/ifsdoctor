@@ -1,0 +1,10 @@
+/content={
+[uid=wrong] $UNEXPANDED
+# payload
+text \} tail\\
+   }
+/empty={
+}
+[type=link] /link-typed={
+payload
+}

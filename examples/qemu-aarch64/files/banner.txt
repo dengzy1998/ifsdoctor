@@ -1,0 +1,2 @@
+Welcome to the ifsdoctor QNX 8.0 image analysis example.
+This compressible data exercises payload estimation on the host.
